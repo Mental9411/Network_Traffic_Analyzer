@@ -1,0 +1,2 @@
+# Kali Linux package recommended: sudo apt install python3-scapy
+scapy>=2.5.0
